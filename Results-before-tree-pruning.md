@@ -1,12 +1,12 @@
 Analysed performance just before we start branching based on probability. Results based on commit #7203389, release build.
 
-![](frac_passing_critical.svg)
+![](images/frac_passing_critical.svg)
 
-![](cached_evals.svg)
+![](image/scached_evals.svg)
 
-![](evals_per_move.svg)
+![](images/evals_per_move.svg)
 
-![](moves_per_sec.svg)
+![](images/moves_per_sec.svg)
 <!-- <img src="passing_critical.svg" alt="Frac passing critical graph" width="200"/> -->
 
 #### Conclusions:
